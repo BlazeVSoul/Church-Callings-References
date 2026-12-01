@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#F5F0E6">
+    <title>Calling Reference</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1>Calling Directory</h1>
+        <p>Church Calling Reference</p>
+    </header>
+
+    <main class="container">
+        <div class="search-container">
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search callings..."
+                aria-label="Search callings"
+            >
+        </div>
+
+        <section id="directoryView">
+            <h2 class="section-title">Organizations</h2>
+            <div id="categoryList" class="category-list"></div>
+        </section>
+
+        <section id="detailView" class="detail-view" hidden>
+            <button id="backButton" class="back-button" type="button">
+                &larr; Back to Directory
+            </button>
+
+            <article id="callingContent" class="calling-content"></article>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Calling Directory</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

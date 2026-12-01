@@ -1,0 +1,3529 @@
+{
+  "categories": [
+    {
+      "name": "Primary Callings",
+      "callings": [
+        {
+          "title": "Primary President",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/12-primary?lang=eng#title_number17"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of Primary",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Primary helps children feel their Heavenly Father’s love; learn about His plan of happiness; live the gospel of Jesus Christ; and feel, recognize, and act on the influence of the Holy Ghost. Primary is also a time to prepare for, make, and keep sacred covenants as children participate in God’s work of salvation and exaltation. (See General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 12.1.)"
+                }
+              ]
+            },
+            {
+              "heading": "President and Presidency",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Primary presidency helps parents prepare children to enter and progress along the covenant path. This is one of their most important responsibilities. The president serves as a ward council member. She and her counselors meet together regularly and also have meetings with the bishop or his assigned counselor. The presidency oversees Primary meetings, ministering to individual children, teachers and leaders, and the administrative needs of the Primary. (See 12.3.2.)"
+                }
+              ]
+            },
+            {
+              "heading": "Classes and Singing Time",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "It is a sacred privilege to teach children. Primary leaders love and teach children in the Savior’s way. Primary classes are organized by age and the number of teachers available (see 12.1.3). Singing time helps children feel Heavenly Father’s love and learn about His plan of happiness (see 12.1.4)."
+                }
+              ]
+            },
+            {
+              "heading": "Meetings and Councils",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Primary president represents the needs of the children while meeting and counseling with leaders in the ward. This includes ongoing meetings with the bishop or assigned counselor, ward council, presidency and secretary, parents, and others. (See 12.3.2.)"
+                }
+              ]
+            },
+            {
+              "heading": "Teachers and Leaders",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Teaching God’s children is a sacred privilege. The Primary presidency provides support to Primary teachers and leaders during classes, nursery, and singing time (see 12.3.5). The Primary presidency recommends to the bishopric men and women to serve in Primary and nursery callings."
+                }
+              ]
+            },
+            {
+              "heading": "Primary Activities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Primary activity leaders plan fun and engaging activities that help accomplish God’s work of salvation and exaltation. Service and activities should build testimonies, strengthen families, and provide opportunities to bless others. Primary activities are generally held two times a month for children ages 8–11. (See 12.3.6.)"
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "All adults who work with children and youth must complete the Protecting Children and Youth training within one month of being sustained (ProtectingChildren.ChurchofJesusChrist.org). Guidelines and policies regarding children with special needs, safety requirements, the Children and Youth program, and others are found in section 12.5 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Counselor in the Primary Presidency",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/12-primary?lang=eng#title_number17"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of Primary",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Primary helps children feel their Heavenly Father’s love; learn about His plan of happiness; live the gospel of Jesus Christ; and feel, recognize, and act on the influence of the Holy Ghost. Primary is also a time to prepare for, make, and keep sacred covenants as children participate in God’s work of salvation and exaltation. (See General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 12.1.)"
+                }
+              ]
+            },
+            {
+              "heading": "Counselors",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Primary presidency helps parents prepare children to enter and progress along the covenant path. This is one of their most important responsibilities. The presidency oversees Primary meetings, ministering to individual children, teachers and leaders, and the administrative needs of the Primary. (See 12.3.2.)"
+                }
+              ]
+            },
+            {
+              "heading": "Classes and Singing Time",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "It is a sacred privilege to teach children. Primary leaders love and teach children in the Savior’s way. Primary classes are organized by age and the number of teachers available (see 12.1.3). Singing time helps children feel Heavenly Father’s love and learn about His plan of happiness (see 12.1.4)."
+                }
+              ]
+            },
+            {
+              "heading": "Meetings and Councils",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The president and her counselors meet regularly. They also have meetings with the bishop or his assigned counselor. (See 12.3.2.)"
+                }
+              ]
+            },
+            {
+              "heading": "Teachers and Leaders",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Teaching God’s children is a sacred privilege. The Primary presidency provides support to Primary teachers and leaders during classes, nursery, and singing time (see 12.3.5). The Primary presidency recommends to the bishopric men and women to serve in Primary and nursery callings."
+                }
+              ]
+            },
+            {
+              "heading": "Primary Activities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Primary activity leaders plan fun and engaging activities that help accomplish God’s work of salvation and exaltation. Service and activities should build testimonies, strengthen families, and provide opportunities to bless others. Primary activities are generally held two times a month for children ages 8–11. (See 12.3.6.)"
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "All adults who work with children and youth must complete the Protecting Children and Youth training within one month of being sustained (ProtectingChildren.ChurchofJesusChrist.org). Guidelines and policies regarding children with special needs, safety requirements, the Children and Youth program, and others are found in section 12.5 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Primary Secretary",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/12-primary?lang=eng#title_number18"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of Primary",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Primary helps children feel their Heavenly Father’s love; learn about His plan of happiness; live the gospel of Jesus Christ; and feel, recognize, and act on the influence of the Holy Ghost. Primary is also a time to prepare for, make, and keep sacred covenants as children participate in God’s work of salvation and exaltation. (See General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 12.1.)"
+                }
+              ]
+            },
+            {
+              "heading": "Secretary",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Primary secretary assists the presidency with administrative needs. The secretary makes the presidency aware of new children and visitors, children eligible for baptism, and class advancements. She helps with Sunday Primary meeting assignments and prepares agendas and attends meetings. The secretary also works closely with Primary and nursery teachers and leaders on matters related to children. (See 12.3.3.)"
+                }
+              ]
+            },
+            {
+              "heading": "Classes and Singing Time",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "It is a sacred privilege to teach children. Primary leaders love and teach children in the Savior’s way. Primary classes are organized by age and the number of teachers available (see 12.1.3). Singing time helps children feel Heavenly Father’s love and learn about His plan of happiness (see 12.1.4)."
+                }
+              ]
+            },
+            {
+              "heading": "Primary Activities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Primary activity leaders plan fun and engaging activities that help accomplish God’s work of salvation and exaltation. Service and activities should build testimonies, strengthen families, and provide opportunities to bless others. Primary activities are generally held two times a month for children ages 8–11. (See 12.3.6.)"
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "All adults who work with children and youth must complete the Protecting Children and Youth training within one month of being sustained (ProtectingChildren.ChurchofJesusChrist.org). Guidelines and policies regarding children with special needs, safety requirements, the Children and Youth program, and others are found in section 12.5 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Primary Teacher",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/12-primary?lang=eng#title_number20"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of Primary",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Primary helps children feel their Heavenly Father’s love; learn about His plan of happiness; live the gospel of Jesus Christ; and feel, recognize, and act on the influence of the Holy Ghost. Primary is also a time to prepare for, make, and keep sacred covenants as children participate in God’s work of salvation and exaltation. (See General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 12.1.)"
+                }
+              ]
+            },
+            {
+              "heading": "Primary Teacher",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Teaching God’s children is a sacred privilege. Primary teachers are called to teach and minister to specific age-groups of children (see 12.3.5). They study the gospel and share with the children what they learn. Teachers encourage children and their families to learn the gospel at home. They invite children to share at church what they are learning at home (see 12.2.1.2)."
+                }
+              ]
+            },
+            {
+              "heading": "Sunday Class",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Primary teachers teach from Come, Follow Me. They follow the principles in Teaching in the Savior’s Way and chapter 17 of the General Handbook. When adults teach children in Church settings, at least two responsible adults should be present (see 12.3.5)."
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "All adults who work with children and youth must complete the Protecting Children and Youth training within one month of being sustained (ProtectingChildren.ChurchofJesusChrist.org). Guidelines and policies regarding children with special needs, safety requirements, the Children and Youth program, and others are found in section 12.5 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Valiant Activity Leader",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/12-primary?lang=eng#title_number21"
+          },
+          "sections": [
+            {
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Valiant activity leaders minister to children as they plan service and activities beginning in January of the year children turn 8 (see 12.2.1.3). Service and activities focus on God’s work of salvation and exaltation. They are fun and engaging. They build testimonies, strengthen families, and foster personal growth."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Valiant activity leaders can be the children’s Primary teachers. They can also be other members the Primary presidency recommends and the bishopric calls. At least two leaders attend each activity. Leaders can be two women, two men, or a married couple. Leaders must complete the training at ProtectingChildren.ChurchofJesusChrist.org. (See 12.5.1.)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Nursery Leader",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/12-primary?lang=eng#title_number20"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of Primary",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Primary helps children feel their Heavenly Father’s love; learn about His plan of happiness; live the gospel of Jesus Christ; and feel, recognize, and act on the influence of the Holy Ghost. Primary is also a time to prepare for, make, and keep sacred covenants as children participate in God’s work of salvation and exaltation. (See General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 12.1.)"
+                }
+              ]
+            },
+            {
+              "heading": "Nursery Leader",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Teaching God’s children is a sacred privilege. Nursery helps children 18 months to 3 years feel Heavenly Father’s love and learn about His plan of happiness. Nursery leaders love, teach, and minister to the children. They also ensure their safety and well-being (see 12.1.5)."
+                }
+              ]
+            },
+            {
+              "heading": "Sunday Class",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Nursery leaders teach from Behold Your Little Ones. They follow the principles in Teaching in the Savior’s Way and chapter 17 of the General Handbook. When adults teach children in Church settings, at least two responsible adults should be present (see 12.3.5)."
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "All adults who work with children and youth must complete the Protecting Children and Youth training within one month of being sustained (ProtectingChildren.ChurchofJesusChrist.org). Guidelines and policies regarding children with special needs, safety requirements, the Children and Youth program, and others are found in section 12.5 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Music Leader and Pianist",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/12-primary?lang=eng#title_number19"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of Primary",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Primary helps children feel their Heavenly Father’s love; learn about His plan of happiness; live the gospel of Jesus Christ; and feel, recognize, and act on the influence of the Holy Ghost. Primary is also a time to prepare for, make, and keep sacred covenants as children participate in God’s work of salvation and exaltation. (See General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 12.1.)"
+                }
+              ]
+            },
+            {
+              "heading": "Music Leader",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The music leader and pianist teach children the gospel of Jesus Christ through music during singing time. Music reinforces weekly study of the scriptures as outlined in Come, Follow Me."
+                }
+              ]
+            },
+            {
+              "heading": "Helping Other Leaders",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The music leader can help with music for nursery when invited. An additional music leader may be called if needed. The music leader works with the Primary presidency to help the children prepare for the annual children’s sacrament meeting presentation"
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "All adults who work with children and youth must complete the Protecting Children and Youth training within one month of being sustained (ProtectingChildren.ChurchofJesusChrist.org). Guidelines and policies regarding children with special needs, safety requirements, the Children and Youth program, and others are found in section 12.5 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sunday School Callings",
+      "callings": [
+        {
+          "title": "Sunday School President",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/13-sunday-school?lang=eng#title_number5"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of Sunday School",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Sunday School helps accomplish God’s work of salvation and exaltation. It does this by helping God’s children learn and live the gospel of Jesus Christ (see General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 13.1)."
+                }
+              ]
+            },
+            {
+              "heading": "Sunday School Presidency",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The president is responsible for serving on the ward council, overseeing gospel learning and teaching at home and at church, and organizing classes. The president also supports, encourages, and instructs teachers to become more effective by following the principles in the scriptures and Teaching in the Savior’s Way (see 13.2.2.2). His counselors assist him."
+                }
+              ]
+            },
+            {
+              "heading": "Sunday Classes",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Sunday School classes are held every Sunday to increase faith in Jesus Christ, build unity, and strengthen families and homes. Class sizes will vary based on the needs of each ward (see 13.3). Sunday School teachers use the scriptures, scheduled lessons in Come, Follow Me, and the words of modern-day prophets as their main resources for teaching."
+                }
+              ]
+            },
+            {
+              "heading": "Home-Centered Learning",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Parents are responsible for teaching the gospel to their children (see 13.5). Sunday School teachers and leaders encourage members to seek their own inspiration about how to study and teach the gospel in their homes (see 17.2)."
+                }
+              ]
+            },
+            {
+              "heading": "Teacher Council Meetings",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "In teacher council meetings, teachers counsel together about principles of Christlike teaching. They also counsel about how to improve gospel learning and teaching. Teaching in the Savior’s Way is used as a resource (see 17.4). These meetings are held quarterly during class time on Sunday and are usually led by the Sunday School president (see 13.4)."
+                }
+              ]
+            },
+            {
+              "heading": "Teacher Council Meetings for Parents",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Under the direction of the bishop and ward council, the Sunday School president helps organize teacher council meetings for parents. These meetings follow the same format and frequency as regular teacher council meetings, but in this case parents are invited to attend. The purpose is to help parents become better teachers in their homes. Teaching in the Savior’s Way and the introductory materials in Come, Follow Me should be used as resources (see 17.4)."
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "All adults who work with youth must complete the children and youth protection training within one month of being sustained (ProtectingChildren.ChurchofJesusChrist.org). Additional Sunday School guidelines are found in section 13.7 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Counselor in the Sunday School Presidency",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": ""
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of Sunday School",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Sunday School helps accomplish God’s work of salvation and exaltation. It does this by helping God’s children learn and live the gospel of Jesus Christ (see General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 13.1, Gospel Library)."
+                }
+              ]
+            },
+            {
+              "heading": "Sunday School Presidency",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The president is responsible for serving on the ward council, overseeing gospel learning and teaching at home and at church, and organizing classes. His counselors assist him. The Sunday School presidency supports, encourages, and instructs teachers to become more effective by following the principles in the scriptures and Teaching in the Savior’s Way (see 13.2.2.2)."
+                }
+              ]
+            },
+            {
+              "heading": "Sunday Classes",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Sunday School classes are held every Sunday to increase faith in Jesus Christ, build unity, and strengthen families and homes. Class sizes will vary based on the needs of each ward (see 13.3). Sunday School teachers use the scriptures, scheduled lessons in Come, Follow Me, and the words of modern-day prophets as their main resources for teaching."
+                }
+              ]
+            },
+            {
+              "heading": "Home-Centered Learning",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Parents are responsible for teaching the gospel to their children (see 13.5). Sunday School teachers and leaders encourage members to seek their own inspiration about how to study and teach the gospel in their homes (see 17.2)."
+                }
+              ]
+            },
+            {
+              "heading": "Teacher Council Meetings",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Counselors assist the Sunday School president to organize and carry out teacher council meetings. In teacher council meetings, teachers counsel together about principles of Christlike teaching. They also counsel about how to improve gospel learning and teaching. Teaching in the Savior’s Way is used as a resource (see 17.4). These meetings are held quarterly during class time on Sunday and are usually led by the Sunday School president (see 13.4)."
+                }
+              ]
+            },
+            {
+              "heading": "Teacher Council Meetings for Parents",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Counselors assist the Sunday School president to organize and carry out teacher council meetings for parents. This meeting follows the same format as regular teacher council meetings, but in this case parents are invited to attend. The purpose is to help parents become better teachers in their homes. Teaching in the Savior’s Way is used as a resource (see 17.4)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sunday School Secretary",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": ""
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of Sunday School",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Sunday School helps accomplish God’s work of salvation and exaltation. It does this by helping God’s children learn and live the gospel of Jesus Christ (see General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 13.1)."
+                }
+              ]
+            },
+            {
+              "heading": "Presidency and Secretary",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Sunday School president is responsible for overseeing gospel learning and teaching at home and at church. His counselors assist him. The secretary can help the presidency keep track of assignments and attendance (see 13.2.2.2)."
+                }
+              ]
+            },
+            {
+              "heading": "Sunday Classes",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Sunday School classes are held every Sunday to increase faith in Jesus Christ, build unity, and strengthen families and homes. Class sizes will vary based on the needs of each ward (see 13.3). Sunday School teachers use the scriptures, scheduled lessons in Come, Follow Me, and the words of modern-day prophets as their main resources for teaching."
+                }
+              ]
+            },
+            {
+              "heading": "Home-Centered Learning",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Parents are responsible for teaching the gospel to their children (see 13.5). Sunday School teachers and leaders encourage members to seek their own inspiration about how to study and teach the gospel in their homes (see 17.2)."
+                }
+              ]
+            },
+            {
+              "heading": "Teacher Council Meetings",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The secretary can assist the Sunday School president to organize and carry out teacher council meetings and teacher council meetings for parents on a quarterly basis."
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "All adults who work with youth must complete the children and youth protection training within one month of being sustained (ProtectingChildren.ChurchofJesusChrist.org). Additional Sunday School guidelines are found in section 13.7 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sunday School Teacher",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/13-sunday-school?lang=eng#title_number6"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of Sunday School",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Sunday School helps accomplish God’s work of salvation and exaltation. It does this by helping God’s children learn and live the gospel of Jesus Christ (see General Handbook, 13.1)."
+                }
+              ]
+            },
+            {
+              "heading": "Sunday School Teachers",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Sunday School teachers get to know class members, including those who do not attend classes. Teachers support members in their efforts to learn and live the gospel of Jesus Christ (see 13.2.3). Teachers are led by the ward Sunday School presidency and attend quarterly teacher council meetings (see 17.4)."
+                }
+              ]
+            },
+            {
+              "heading": "Sunday School Classes",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Sunday School classes are held every Sunday to increase faith in Jesus Christ, build unity, and strengthen families and homes. They last 25 minutes. The size of the class varies based on the needs of each ward. To prepare to teach, Sunday School teachers use the scriptures and scheduled lessons in Come, Follow Me (see 13.3)."
+                }
+              ]
+            },
+            {
+              "heading": "Principles of Christlike Teaching",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Teaching in the Savior’s way is a sacred trust and responsibility. When teaching the gospel, follow the example of the Savior, who is the Master Teacher. Sunday School teachers follow the principles in Teaching in the Savior’s Way and chapter 17 of the General Handbook (see 17.1)."
+                }
+              ]
+            },
+            {
+              "heading": "Home-Centered Gospel Learning",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "To become converted to the Lord Jesus Christ, each member of the Church is responsible to learn the gospel for themself. Teachers and leaders are responsible to encourage members to seek their own inspiration about how to study and teach the gospel (see 17.2)."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Relief Society Callings",
+      "callings": [
+        {
+          "title": "Relief Society President",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/9-relief-society?lang=eng#title_number15"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of Relief Society",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Relief Society is a divinely instituted organization for all adult women in the Church. Relief Society helps God’s children prepare to return to His presence. The Prophet Joseph Smith taught that the purpose of Relief Society is to “save souls and relieve suffering”—providing the Savior’s relief (see General Handbook, 9.1)."
+                }
+              ]
+            },
+            {
+              "heading": "Relief Society President",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Relief Society president leads efforts to participate in God’s work of salvation and exaltation. She serves as a member of the ward council and, under the bishop’s guidance, counsels with adult members of the ward. She also oversees records, reports, and finances (see 9.3.2.2)."
+                }
+              ]
+            },
+            {
+              "heading": "Presidency",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The president and her counselors oversee ministering sisters, Sunday instruction, and activities. They teach sisters their covenant responsibilities, prepare young women to participate in Relief Society, and coordinate efforts to strengthen young adult sisters (see 9.4). The Relief Society presidency and secretary meet regularly (see 9.3.2.3)."
+                }
+              ]
+            },
+            {
+              "heading": "Leadership and Councils",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Relief Society leaders plan Sunday meetings, activities, ministering, service, and other interactions to provide women with experiences in God’s work of salvation and exaltation. Members of the Relief Society and Elders Quorum work in unity (see 9.2)."
+                }
+              ]
+            },
+            {
+              "heading": "Relief Society and Elders Quorum",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Relief Society and elders quorum presidencies coordinate ministering assignments and help lead temple and family history work and efforts to invite all to receive the blessings of the gospel. They also have a key role in teaching ward members the principles of ministering to those in need, living the law of the fast, building self-reliance, and increasing personal and family preparedness (see 22.6.2)."
+                }
+              ]
+            },
+            {
+              "heading": "Sunday Meetings",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Relief Societies meet every Sunday to increase faith in Jesus Christ, build unity, and strengthen families and homes. Meetings begin with prayer and include time for counseling together and gospel instruction and discussion based on recent conference talks (see 9.2.1.2)."
+                }
+              ]
+            },
+            {
+              "heading": "Service and Activities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Relief Society presidencies may plan activities to strengthen sisters’ faith in Jesus Christ, increase their desire to make and keep covenants, and give them opportunities to serve together. The president oversees these activities and may ask a counselor or another sister to take the lead in planning and carrying them out (see 9.2.1.3)."
+                }
+              ]
+            },
+            {
+              "heading": "Additional Callings",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The bishop and Relief Society president discuss the need for additional callings. These include teachers, service coordinators, activities coordinators, assistants and committee members, assistant secretaries, and ministering secretaries. As needed, the presidency may assign sisters to help with Relief Society efforts in other ways (see 9.3.4)."
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Additional guidelines and policies are found in section 9.6 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Counselor in the Relief Society Presidency",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/9-relief-society?lang=eng#title_number15"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of Relief Society",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Relief Society is a divinely instituted organization for all adult women in the Church. Relief Society helps God’s children prepare to return to His presence. The Prophet Joseph Smith taught that the purpose of Relief Society is to “save souls and relieve suffering”—providing the Savior’s relief (see General Handbook, 9.1)."
+                }
+              ]
+            },
+            {
+              "heading": "Counselors",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The president and her counselors oversee ministering sisters, Sunday instruction, and activities. They teach sisters their covenant responsibilities, prepare young women to participate in Relief Society, and coordinate efforts to strengthen young adult sisters (see 9.4). The Relief Society presidency and secretary meet regularly (see 9.3.2.3)."
+                }
+              ]
+            },
+            {
+              "heading": "Leadership and Councils",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Relief Society leaders plan Sunday meetings, activities, ministering, service, and other interactions to provide women with experiences in God’s work of salvation and exaltation. Members of the Relief Society and Elders Quorum work in unity (see 9.2)."
+                }
+              ]
+            },
+            {
+              "heading": "Relief Society and Elders Quorum",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Relief Society and Elders Quorum presidencies coordinate ministering assignments and help lead temple and family history work and efforts to invite all to receive the blessings of the gospel. They also have a key role in teaching ward members the principles of ministering to those in need, living the law of the fast, building self-reliance, and increasing personal and family preparedness (see 22.6.2)."
+                }
+              ]
+            },
+            {
+              "heading": "Sunday Meetings",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Relief Societies meet every Sunday to increase faith in Jesus Christ, build unity, and strengthen families and homes. Meetings begin with prayer and include time for counseling together and gospel instruction and discussion based on recent general conference talks (see 9.2.1.2)."
+                }
+              ]
+            },
+            {
+              "heading": "Service and Activities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Relief Society presidencies may plan activities to strengthen sisters’ faith in Jesus Christ, increase their desire to make and keep covenants, and give them opportunities to serve together. The president oversees these activities and may ask a counselor or another sister to take the lead in planning and carrying them out (see 9.2.1.3)."
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Additional guidelines and policies are found in section 9.6 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Relief Society Secretary",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/9-relief-society?lang=eng#title_number16"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of Relief Society",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Relief Society is a divinely instituted organization for all adult women in the Church. Relief Society helps God’s children prepare to return to His presence. The Prophet Joseph Smith taught that the purpose of Relief Society is to “save souls and relieve suffering”—providing the Savior’s relief (see General Handbook, 9.1)."
+                }
+              ]
+            },
+            {
+              "heading": "Secretary",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Relief Society presidency and secretary meet regularly (see 9.3.2.3). The secretary’s responsibilities could include preparing agendas for and taking notes in meetings, tracking assignments, scheduling ministering interviews, keeping attendance, submitting reports, helping prepare an annual budget, and tracking expenses (see 9.3.3). Assistant secretaries and a ministering secretary may be called to assist the secretary (see 9.3.4)."
+                }
+              ]
+            },
+            {
+              "heading": "Leadership and Councils",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Relief Society leaders plan Sunday meetings, activities, ministering, service, and other interactions to provide women with experiences in God’s work of salvation and exaltation. Members of the Relief Society and Elders Quorum work in unity (see 9.2)."
+                }
+              ]
+            },
+            {
+              "heading": "Sunday Meetings",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Relief Societies meet every Sunday to increase faith in Jesus Christ, build unity, and strengthen families and homes. Meetings begin with prayer and include time for counseling together and gospel instruction and discussion based on recent general conference talks (see 9.2.1.2)."
+                }
+              ]
+            },
+            {
+              "heading": "Service and Activities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Relief Society presidencies may plan activities to strengthen sisters’ faith in Jesus Christ, increase their desire to make and keep covenants, and give them opportunities to serve together. The president oversees these activities and may ask a counselor or another sister to take the lead in planning and carrying them out (see 9.2.1.3)."
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Additional guidelines and policies are found in section 9.6 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Relief Society Teacher",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": ""
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of Relief Society",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Relief Society is a divinely instituted organization for all adult women in the Church. Relief Society helps God’s children prepare to return to His presence. The Prophet Joseph Smith taught that the purpose of Relief Society is to “save souls and relieve suffering”—by providing the Savior’s relief (see General Handbook, 9.1)."
+                }
+              ]
+            },
+            {
+              "heading": "Relief Society Teachers",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Teachers are called to help people strengthen their faith in Heavenly Father and Jesus Christ. Relief Society teachers support the presidency. The Relief Society presidency prayerfully selects messages to teach based on sisters’ needs (see 9.2.1.2)."
+                }
+              ]
+            },
+            {
+              "heading": "Sunday Meetings",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Relief Societies meet every Sunday to increase faith in Jesus Christ, build unity, and strengthen families and homes. Meetings begin with prayer and include time for counseling together and gospel instruction and discussion based on recent conference talks (see 9.2.1.2)."
+                }
+              ]
+            },
+            {
+              "heading": "Principles of Christlike Teaching",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Teaching in the Savior’s way is a sacred trust and responsibility. When teaching the gospel, follow the example of the Savior, who is the Master Teacher. Relief Society teachers follow the principles in Teaching in the Savior’s Way and chapter 17 of the General Handbook (see 17.1)."
+                }
+              ]
+            },
+            {
+              "heading": "Home-Centered Gospel Learning",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "When members learn and live the gospel at home, their conversion to Heavenly Father and Jesus Christ deepens. Relief Society leaders encourage sisters to study the scriptures and the words of living prophets, individually and with their families (see 17.2)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Additional Callings and Assignments in Relief Society",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/9-relief-society?lang=eng#title_number60"
+          },
+          "sections": [
+            {
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Relief Society teachers to teach in Sunday meetings.",
+                    "A service coordinator to help plan and carry out service to people in need (see 9.2.2.2). Assistants and committee members may also be called.",
+                    "An activity coordinator to help plan and carry out Relief Society activities (see 9.2.1.3). Assistants and committee members may also be called.",
+                    "Assistant secretaries to help the Relief Society secretary.",
+                    "Ministering secretaries to organize ministering interviews and help prepare quarterly reports."
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "If these or other callings are needed, the Relief Society presidency recommends sisters to serve. They make these recommendations to the bishopric. If the bishopric approves, a member of the bishopric calls them. He presents them for sustaining in sacrament meeting and sets them apart."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "As needed, the Relief Society presidency may assign sisters to help with Relief Society efforts in other ways. These assignments could include the following:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Helping young women progress into Relief Society",
+                    "Serving as a specialist for sisters with specific circumstances, such as widows, young adults, or mothers with young children"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Sisters with short-term assignments do not need to be called and set apart."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Elders Quorum Callings",
+      "callings": [
+        {
+          "title": "Elders Quorum President",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/8-elders-quorum?lang=eng#title_number11"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of Elders Quorum",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Melchizedek Priesthood helps God’s children prepare to return to His presence. Members of the Elders Quorum work together to help accomplish God’s work of salvation and exaltation. They serve others, fulfill priesthood duties, build unity, and learn and live doctrine (see General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 8.1)."
+                }
+              ]
+            },
+            {
+              "heading": "Elders Quorum President",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Elders Quorum President teaches quorum members their priesthood duties. His responsibilities also include serving on the ward council; organizing efforts with the Relief Society presidency; and overseeing ministering, activities, reports, records, and finances. His counselors and secretary assist him (see 8.3.3.2)."
+                }
+              ]
+            },
+            {
+              "heading": "Presidency",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Elders Quorum presidency and secretary meet regularly. Helping prospective elders prepare to receive the Melchizedek Priesthood is one of the presidency’s highest priorities (see 8.4)."
+                }
+              ]
+            },
+            {
+              "heading": "Elders Quorum and Relief Society",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Elders quorum and Relief Society presidencies coordinate ministering assignments and help lead temple and family history work and efforts to invite all to receive the blessings of the gospel. They also have a key role in teaching ward members the principles of ministering, ministering interviews, living the law of the fast, building self-reliance, and increasing personal and family preparedness (see 22.6.2)."
+                }
+              ]
+            },
+            {
+              "heading": "Sunday Meetings",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Elders quorums meet every Sunday to increase faith in Jesus Christ, build unity, and strengthen families and homes. The elders quorum presidency prayerfully selects messages from the most recent general conference to discuss based on members’ needs (see 8.2.1.2)."
+                }
+              ]
+            },
+            {
+              "heading": "Service and Activities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Elders quorum presidencies may plan activities to strengthen quorum members and give them opportunities to serve together (see 8.2.1.3)."
+                }
+              ]
+            },
+            {
+              "heading": "Additional Callings",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The bishop and elders quorum president discuss the need for additional callings as needed (see 8.3.5)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Counselor in the Elders Quorum Presidency",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/8-elders-quorum?lang=eng#title_number11"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of Elders Quorum",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Melchizedek Priesthood helps God’s children prepare to return to His presence. Members of the elders quorum work together to help accomplish God’s work of salvation and exaltation. They serve others, fulfill priesthood duties, build unity, and learn and live doctrine (see General Handbook, Serving in The Church of Jesus Christ of Latter-day Saints, 8.1)."
+                }
+              ]
+            },
+            {
+              "heading": "Counselors",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The elders quorum counselors support the president with his responsibilities to organize efforts with the Relief Society presidency and oversee ministering, activities, reports, records, and finances. Counselors from the elders quorum and the Relief Society may be assigned to lead ward missionary work or temple and family history efforts (see 8.3.3.2)."
+                }
+              ]
+            },
+            {
+              "heading": "Presidency",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The elders quorum presidency and secretary meet regularly. Helping prospective elders prepare to receive the Melchizedek Priesthood is one of the presidency’s highest priorities (see 8.4)."
+                }
+              ]
+            },
+            {
+              "heading": "Elders Quorum and Relief Society",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Elders quorum and Relief Society presidencies coordinate ministering assignments and help lead temple and family history work and efforts to invite all to receive the blessings of the gospel. They also have a key role in teaching ward members the principles of ministering, ministering interviews, living the law of the fast, building self-reliance, and increasing personal and family preparedness (see 22.6.2)."
+                }
+              ]
+            },
+            {
+              "heading": "Sunday Meetings",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Elders quorums meet every Sunday to increase faith in Jesus Christ, build unity, and strengthen families and homes. The elders quorum presidency prayerfully selects messages from the most recent general conference to discuss based on members’ needs (see 8.2.1.2)."
+                }
+              ]
+            },
+            {
+              "heading": "Service and Activities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Elders quorum presidencies may plan activities to strengthen quorum members and give them opportunities to serve together. Presidencies discuss activities with the bishop (see 8.2.1.3)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Elders Quorum Secretary",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/8-elders-quorum?lang=eng#title_number12"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of Elders Quorum",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Melchizedek Priesthood helps God’s children prepare to return to His presence. Members of the elders quorum work together to help accomplish God’s work of salvation and exaltation. They serve others, fulfill priesthood duties, build unity, and learn and live doctrine (see General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 8.1)."
+                }
+              ]
+            },
+            {
+              "heading": "Elders Quorum Secretary",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The elders quorum presidency and secretary meet regularly. The secretary’s responsibilities could include preparing agendas, taking notes, keeping track of assignments, scheduling ministering interviews, preparing and submitting attendance reports, and helping prepare a budget (see 8.3.4)."
+                }
+              ]
+            },
+            {
+              "heading": "Sunday Meetings",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Elders quorums meet every Sunday to increase faith in Jesus Christ, build unity, and strengthen families and homes. The elders quorum presidency prayerfully selects messages from the most recent general conference to discuss based on members’ needs (see 8.2.1.2)."
+                }
+              ]
+            },
+            {
+              "heading": "Service and Activities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Elders quorum presidencies may plan activities to strengthen quorum members and give them opportunities to serve together (see 8.2.1.3)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Additional Callings in Elders Quorum",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/8-elders-quorum?lang=eng#title_number35"
+          },
+          "sections": [
+            {
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The following additional callings may be helpful. The bishop and elders quorum president discuss whether they are needed."
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Elders quorum teachers to teach in Sunday quorum meetings",
+                    "A service coordinator to help plan and carry out service to people in need (see 8.2.2.2). Assistants and committee members may also be called.",
+                    "An activity coordinator to help plan and carry out elders quorum activities (see 8.2.1.3). Assistants and committee members may also be called.",
+                    "Assistant secretaries to help the elders quorum secretary",
+                    "Ministering secretaries to organize ministering interviews and help prepare quarterly reports"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "If these or other callings are needed, the elders quorum presidency recommends brethren to serve. They make these recommendations to the bishopric. If the bishopric approves, a member of the quorum presidency calls them. He presents them for sustaining in a quorum meeting and sets them apart."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Young Women",
+      "callings": [
+        {
+          "title": "Young Women Class President",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/11-young-women?lang=eng#title_number20"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of Young Women",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Young Women organization helps God’s beloved daughters prepare to return to His presence. It helps young women become lifelong disciples of Jesus Christ as they make and keep sacred covenants and deepen their conversion. In their classes and gatherings, young women serve others, fulfill covenant responsibilities, build unity, and learn and live doctrine. (See General Handbook, 11.1.1.)"
+                }
+              ]
+            },
+            {
+              "heading": "Young Women Class President",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Class presidents lead the class’s efforts to participate in God’s work of salvation and exaltation, get to know and serve each young woman, plan and conduct Sunday class meetings and other activities, participate in ward efforts to share the gospel, and participate in temple and family history efforts (see 11.3.4.2). Her counselors assist her."
+                }
+              ]
+            },
+            {
+              "heading": "Presidency Meetings",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Young Women class presidencies meet regularly and are joined by the adult Young Women leaders assigned to support them. They counsel together and seek revelation about the Lord’s will for their class. These meetings may include discussions on serving class members, with special attention to supporting new members and reaching out to less-active members, and planning class meetings, service, and activities. (See 11.3.4.3.)"
+                }
+              ]
+            },
+            {
+              "heading": "Ward Youth Council",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The ward youth council discusses ways to help others build testimonies, receive saving ordinances, keep covenants, and become consecrated followers of Jesus Christ. They counsel together about the needs of the young women and young men in the ward. They may discuss activities to meet these needs. (See 11.3.4.4.)"
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "For additional guidelines and policies, see section 11.6 in the General Handbook."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Counselor in the Young Women Class Presidency",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/11-young-women?lang=eng#title_number20https://www.churchofjesuschrist.org/study/manual/general-handbook/11-young-women?lang=eng#title_number20"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of Young Women",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Young Women organization helps God’s beloved daughters prepare to return to His presence. It helps young women become lifelong disciples of Jesus Christ as they make and keep sacred covenants and deepen their conversion. In their classes and gatherings, young women serve others, fulfill covenant responsibilities, build unity, and learn and live doctrine. (See General Handbook, 11.1.1.)"
+                }
+              ]
+            },
+            {
+              "heading": "Young Women Class Counselor",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The class president and her counselors lead the class’s efforts to participate in God’s work of salvation and exaltation, get to know and serve each young woman, plan and conduct Sunday class meetings and other activities, participate in ward efforts to share the gospel, and participate in temple and family history efforts (see 11.3.4.2)."
+                }
+              ]
+            },
+            {
+              "heading": "Presidency Meetings",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Young Women class presidencies meet regularly and are joined by the adult Young Women leaders assigned to support them. They counsel together and seek revelation about the Lord’s will for their class. These meetings may include discussions on serving class members, with special attention to supporting new members and reaching out to less-active members, and planning class meetings, service, and activities. (See 11.3.4.3.)"
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "For additional guidelines and policies, see section 11.6 in the General Handbook."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Young Women Class Secretary",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/11-young-women?lang=eng#title_number20"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of Young Women",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Young Women organization helps God’s beloved daughters prepare to return to His presence. It helps young women become lifelong disciples of Jesus Christ as they make and keep sacred covenants and deepen their conversion. In their classes and gatherings, young women serve others, fulfill covenant responsibilities, build unity, and learn and live doctrine. (See General Handbook, 11.1.1.)"
+                }
+              ]
+            },
+            {
+              "heading": "Young Women Class Secretary",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Young Women class secretary supports the class presidency and Young Women leaders to serve or minister to class members. She prepares an agenda for presidency meetings, takes notes, and keeps track of assignments and attendance in Sunday meetings (11.3.4.2)."
+                }
+              ]
+            },
+            {
+              "heading": "Presidency Meetings",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Young Women class presidencies meet regularly and are joined by the class secretary and the adult Young Women leaders assigned to support them. They counsel together and seek revelation about the Lord’s will for their class. These meetings may include discussions on serving class members, with special attention to supporting new members and reaching out to less-active members, and planning class meetings, service, and activities. (See 11.3.4.3.)"
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "For additional guidelines and policies, see section 11.6 in the General Handbook."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Young Women President",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/11-young-women?lang=eng#title_number18"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of Young Women",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Young Women organization helps God’s beloved daughters prepare to return to His presence. It helps young women make and keep sacred covenants and deepen their conversion to Jesus Christ and His gospel. In their classes, young women serve others, fulfill covenant responsibilities, build unity, and learn and live doctrine. (See General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 11.1.1.)"
+                }
+              ]
+            },
+            {
+              "heading": "President and Presidency",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The president serves on the ward council and ward youth council (see 11.3.4.4). She holds presidency meetings regularly and meets with the bishop. The presidency ministers to the young women as they become lifelong disciples of Jesus Christ. They teach class presidencies their responsibilities and support them as they lead. (See 11.3.2.) The president oversees records, reports, and finances. Her counselors provide support. The president also counsels with young women about challenges that do not require the bishop or involve abuse."
+                }
+              ]
+            },
+            {
+              "heading": "Youth Leadership",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Young Women presidency supports the youth leaders. Class presidents serve on the ward youth council. Class presidencies lead and minister to the young women as they draw closer to the Savior and participate in God’s work of salvation and exaltation. With the support of adult leaders, they plan service projects, activities, and Sunday meetings. (See 11.3.4.2.)"
+                }
+              ]
+            },
+            {
+              "heading": "Sunday Classes",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Bishoprics and adult Young Women leaders prayerfully decide how to organize classes according to age. They consider leadership opportunities for young women. Each class, regardless of size, should have a president and, where possible, one or two counselors and a secretary (see 11.1.3)."
+                }
+              ]
+            },
+            {
+              "heading": "Service and Activities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Class presidencies, supported by adult leaders, plan service and activities that build testimonies, strengthen families, foster class unity, and provide opportunities to bless others (see 11.2.1.3). Service and activities are an opportunity to gather youth and share the joy of living the gospel and participating in the Lord’s mighty work."
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "All adults who work with children and youth must complete the Protecting Children and Youth training within one month of being sustained (ProtectingChildren.ChurchofJesusChrist.org). Guidelines and policies regarding young women with disabilities, youth emblems, and more are found in section 11.6 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Counselor in the Young Women Presidency",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/11-young-women?lang=eng#title_number20https://www.churchofjesuschrist.org/study/manual/general-handbook/11-young-women?lang=eng#title_number18"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of Young Women",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Young Women organization helps God’s beloved daughters prepare to return to His presence. It helps young women make and keep sacred covenants and deepen their conversion to Jesus Christ and His gospel. In their classes, young women serve others, fulfill covenant responsibilities, build unity, and learn and live doctrine. (See General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 11.1.1.)"
+                }
+              ]
+            },
+            {
+              "heading": "Counselors",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The president and counselors minister to the young women as they become lifelong disciples of Jesus Christ. They teach class presidencies about their responsibilities and provide support (see 11.3.2). Counselors also support the president with records, reports, and finances."
+                }
+              ]
+            },
+            {
+              "heading": "Youth Leadership",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Young Women presidency supports the youth leaders. Class presidents serve on the ward youth council. Class presidencies lead and minister to the young women as they draw closer to the Savior and participate in God’s work of salvation and exaltation. With the support of adult leaders, they plan service projects, activities, and Sunday meetings (see 11.3.4.2)."
+                }
+              ]
+            },
+            {
+              "heading": "Sunday Classes",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Bishoprics and adult Young Women leaders prayerfully decide how to organize classes according to age. They consider leadership opportunities for young women. Each class, regardless of size, should have a president and, where possible, one or two counselors and a secretary (see 11.1.3)."
+                }
+              ]
+            },
+            {
+              "heading": "Service and Activities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Class presidencies, supported by adult leaders, plan service and activities that build testimonies, strengthen families, foster class unity, and provide opportunities to bless others (see 11.2.1.3). Service and activities are an opportunity to gather youth and share the joy of living the gospel and participating in the Lord’s mighty work."
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "All adults who work with children and youth must complete the Protecting Children and Youth training within one month of being sustained (ProtectingChildren.ChurchofJesusChrist.org). Guidelines and policies regarding young women with disabilities, youth emblems, and more are found in section 11.6 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Young Women Secretary",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/11-young-women?lang=eng#title_number19"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of Young Women",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Young Women organization helps God’s beloved daughters prepare to return to His presence. It helps young women make and keep sacred covenants and deepen their conversion to Jesus Christ and His gospel. In their classes, young women serve others, fulfill covenant responsibilities, build unity, and learn and live doctrine. (See General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 11.1.1.)"
+                }
+              ]
+            },
+            {
+              "heading": "Secretary",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Young Women secretary assists the president in preparing agendas, taking notes, and tracking assignments for presidency meetings. She also instructs class secretaries, helps them keep attendance records, and assists the Young Women presidency in preparing a budget and account for expenses (see 11.3.3)."
+                }
+              ]
+            },
+            {
+              "heading": "Sunday Classes",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Bishoprics and adult Young Women leaders prayerfully decide how to organize classes according to age. They consider leadership opportunities for young women. Each class, regardless of size, should have a president and, where possible, one or two counselors and a secretary (see 11.1.3)."
+                }
+              ]
+            },
+            {
+              "heading": "Service and Activities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Class presidencies, supported by adult leaders, plan service and activities that build testimonies, strengthen families, foster class unity, and provide opportunities to bless others (see 11.2.1.3). Service and activities are an opportunity to gather youth and share the joy of living the gospel and participating in the Lord’s mighty work."
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "All adults who work with children and youth must complete the Protecting Children and Youth training within one month of being sustained (ProtectingChildren.ChurchofJesusChrist.org). Guidelines and policies regarding young women with disabilities, youth emblems, and more are found in section 11.6 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Young Women Adviser or Specialist",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/11-young-women?lang=eng#title_number25"
+          },
+          "sections": [
+            {
+              "heading": "Who Do I Work With?",
+              "blocks": []
+            },
+            {
+              "heading": "Young Women",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Build sincere relationships with the young women in your ward or branch to help them feel loved and help them come unto Christ."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Encourage them to seek the guidance of the Spirit in fulfilling their sacred roles as young women."
+                }
+              ]
+            },
+            {
+              "heading": "Young Women Class Presidency",
+              "blocks": []
+            },
+            {
+              "heading": "Advisers",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Guide and mentor young women as they lead in their class presidencies."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Help instruct on the five lessons in Leadership Lessons (ChurchofJesusChrist.org) in class presidency meetings."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Help young women who have been invited to teach a lesson to effectively prepare and teach."
+                }
+              ]
+            },
+            {
+              "heading": "Parents",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Parents are responsible to teach their children the gospel."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Learn how leaders can help parents (see General Handbook, 11.2.1.1)."
+                }
+              ]
+            },
+            {
+              "heading": "Young Women Presidency",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Help the Young Women presidency with their responsibilities. Each adviser works with a specific class of young women (see General Handbook, 11.3.5)."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Advisers or specialists attend ward Young Women presidency meetings when invited."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "All specialists and advisers serve under the direction of the ward or branch Young Women presidency."
+                }
+              ]
+            },
+                        {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "All adults who work with children and youth must complete the Protecting Children and Youth training within one month of being sustained (ProtectingChildren.ChurchofJesusChrist.org). Guidelines and policies regarding children with special needs, safety requirements, the Children and Youth program, and others are found in section 12.5 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Aaronic Priesthood Quorums",
+      "callings": [
+        {
+          "title": "Priests Quorum Assistant",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/10-aaronic-priesthood?lang=eng#title_number23"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of the Aaronic Priesthood",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Aaronic Priesthood quorums help young men make and keep sacred covenants and deepen their conversion to Jesus Christ and His gospel. The purpose of a quorum is to help priesthood holders work together to participate in God’s work of salvation and exaltation. (See General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 10.1, Gospel Library.)"
+                }
+              ]
+            },
+            {
+              "heading": "Priests Quorum",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Young men join the priests quorum beginning January of the year they turn 16. If they are prepared and worthy, they may also be ordained priests. Priests have the same duties as deacons and teachers. Priests can also administer the sacrament, perform baptisms (including temple baptisms), and ordain other priests, teachers, or deacons (see Doctrine and Covenants 20:46–52, 73–79; General Handbook, 10.1.3.3)."
+                }
+              ]
+            },
+            {
+              "heading": "Assistant",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The priests quorum assistants support the quorum president, the bishop, with his responsibilities. This includes leading quorum efforts in participating in God’s work of salvation and exaltation; getting to know and serve each quorum member, including those who do not attend quorum meetings; strengthening new and returning members; teaching quorum members their priesthood duties; and planning and conducting quorum meetings (see 10.4.2.) The quorum presidency should meet regularly (see 10.4.3)."
+                }
+              ]
+            },
+            {
+              "heading": "Service and Activities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The bishop and youth quorum leaders, supported by advisers, plan service and activities. These should help accomplish the work of salvation and exaltation. They should be balanced among four areas of personal growth: spiritual, social, physical, and intellectual. (See 10.2.1.3.)"
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Additional guidelines and policies, including supporting young men with disabilities, receiving Children and Youth emblems, and gathering fast offerings, are found in section 10.8 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Priests Quorum Secretary",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/10-aaronic-priesthood?lang=eng#title_number23"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of the Aaronic Priesthood",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Aaronic Priesthood quorums help young men make and keep sacred covenants and deepen their conversion to Jesus Christ and His gospel. The purpose of a quorum is to help priesthood holders work together to participate in God’s work of salvation and exaltation. (See General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 10.1, Gospel Library.)"
+                }
+              ]
+            },
+            {
+              "heading": "Priests Quorum",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Young men join the priests quorum beginning January of the year they turn 16. If they are prepared and worthy, they may also be ordained priests. Priests have the same duties as deacons and teachers. Priests can also administer the sacrament, perform baptisms (including temple baptisms), and ordain other priests, teachers, or deacons (see Doctrine and Covenants 20:46–52, 73–79; General Handbook, 10.1.3.3)."
+                }
+              ]
+            },
+            {
+              "heading": "Secretary",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "When quorum secretaries are called, they prepare agendas for meetings and take notes. They also help the ward clerk or a quorum adviser keep track of attendance. (See 10.4.2.)"
+                }
+              ]
+            },
+            {
+              "heading": "Service and Activities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The bishop and youth quorum leaders, supported by advisers, plan service and activities. These should help accomplish the work of salvation and exaltation. They should be balanced among four areas of personal growth: spiritual, social, physical, and intellectual. (See 10.2.1.3.)"
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Additional guidelines and policies, including supporting young men with disabilities, receiving Children and Youth emblems, and gathering fast offerings, are found in section 10.8 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Teachers Quorum President",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/10-aaronic-priesthood?lang=eng#title_number23https://www.churchofjesuschrist.org/study/manual/general-handbook/10-aaronic-priesthood?lang=eng#title_number23"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of the Aaronic Priesthood",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Aaronic Priesthood quorums help young men make and keep sacred covenants and deepen their conversion to Jesus Christ and His gospel. The purpose of a quorum is to help priesthood holders work together to participate in God’s work of salvation and exaltation. (See General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 10.1, Gospel Library.)"
+                }
+              ]
+            },
+            {
+              "heading": "Teachers Quorum",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Young men join the teachers quorum beginning in January of the year they turn 14. At this time they are also eligible to be ordained teachers if they are prepared and worthy. Teachers have the same duties as deacons. They also prepare the sacrament and serve as ministering brothers. Additional duties are described in Doctrine and Covenants 20:53–59; 84:111. (See 10.1.3.2.)"
+                }
+              ]
+            },
+            {
+              "heading": "President",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The teachers quorum president’s responsibilities include leading quorum efforts in participating in God’s work of salvation and exaltation; getting to know and serve each quorum member, including those who do not attend quorum meetings; strengthening new and returning members; teaching quorum members their priesthood duties; and planning and conducting quorum meetings (see 10.4.2). The quorum presidency should meet regularly (see 10.4.3)."
+                }
+              ]
+            },
+            {
+              "heading": "Youth Council",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The teachers quorum president is a member of the ward youth council. The purpose of this council is to help the youth bring others to Jesus Christ and to help accomplish the work of salvation and exaltation. The bishop presides over the ward youth council. (See 10.4.4.)"
+                }
+              ]
+            },
+            {
+              "heading": "Service and Activities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The bishopric and youth quorum leaders, supported by advisers, plan service and activities. These should help accomplish the work of salvation and exaltation. They should be balanced among four areas of personal growth: spiritual, social, physical, and intellectual. (See 10.2.1.3.)"
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Additional guidelines and policies, including supporting young men with disabilities, receiving Children and Youth emblems, and gathering fast offerings, are found in section 10.8 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Counselor in the Teachers Quorum",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/10-aaronic-priesthood?lang=eng#title_number23"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of the Aaronic Priesthood",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Aaronic Priesthood quorums help young men make and keep sacred covenants and deepen their conversion to Jesus Christ and His gospel. The purpose of a quorum is to help priesthood holders work together to participate in God’s work of salvation and exaltation. (See General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 10.1, Gospel Library.)"
+                }
+              ]
+            },
+            {
+              "heading": "Teachers Quorum",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Young men join the teachers quorum beginning in January of the year they turn 14. At this time they are also eligible to be ordained teachers if they are prepared and worthy. Teachers have the same duties as deacons. They also prepare the sacrament and serve as ministering brothers. Additional duties are described in Doctrine and Covenants 20:53–59; 84:111. (See 10.1.3.2.)"
+                }
+              ]
+            },
+            {
+              "heading": "Counselor",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The teachers quorum counselors support the president with his responsibilities, including leading quorum efforts in participating in God’s work of salvation and exaltation; getting to know and serve each quorum member, including those who do not attend quorum meetings; strengthening new and returning members; teaching quorum members their priesthood duties; and planning and conducting quorum meetings (see 10.4.2). The quorum presidency should meet regularly (see 10.4.3)."
+                }
+              ]
+            },
+            {
+              "heading": "Service and Activities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The bishopric and youth quorum leaders, supported by advisers, plan service and activities. These should help accomplish the work of salvation and exaltation. They should be balanced among four areas of personal growth: spiritual, social, physical, and intellectual. (See 10.2.1.3.)"
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Additional guidelines and policies, including supporting young men with disabilities, receiving Children and Youth emblems, and gathering fast offerings, are found in section 10.8 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Teachers Quorum Secretary",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/10-aaronic-priesthood?lang=eng#title_number23https://www.churchofjesuschrist.org/study/manual/general-handbook/10-aaronic-priesthood?lang=eng#title_number23"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of the Aaronic Priesthood",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Aaronic Priesthood quorums help young men make and keep sacred covenants and deepen their conversion to Jesus Christ and His gospel. The purpose of a quorum is to help priesthood holders work together to participate in God’s work of salvation and exaltation. (See General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 10.1, Gospel Library.)"
+                }
+              ]
+            },
+            {
+              "heading": "Teachers Quorum",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Young men join the teachers quorum beginning in January of the year they turn 14. At this time they are also eligible to be ordained teachers if they are prepared and worthy. Teachers have the same duties as deacons. They also prepare the sacrament and serve as ministering brothers. Additional duties are described in Doctrine and Covenants 20:53–59; 84:111. (See 10.1.3.2.)"
+                }
+              ]
+            },
+            {
+              "heading": "Secretary",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "When quorum secretaries are called, they prepare agendas for meetings and take notes. They also help the ward clerk or a quorum adviser keep track of attendance. (See 10.4.2.)"
+                }
+              ]
+            },
+            {
+              "heading": "Service and Activities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The bishopric and youth quorum leaders, supported by advisers, plan service and activities. These should help accomplish the work of salvation and exaltation. They should be balanced among four areas of personal growth: spiritual, social, physical, and intellectual. (See 10.2.1.3.)"
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Additional guidelines and policies, including supporting young men with disabilities, receiving Children and Youth emblems, and gathering fast offerings, are found in section 10.8 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Deacons Quorum President",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/10-aaronic-priesthood?lang=eng#title_number23https://www.churchofjesuschrist.org/study/manual/general-handbook/10-aaronic-priesthood?lang=eng#title_number23"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of the Aaronic Priesthood",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Aaronic Priesthood quorums help young men make and keep sacred covenants and deepen their conversion to Jesus Christ and His gospel. The purpose of a quorum is to help priesthood holders work together to participate in God’s work of salvation and exaltation. (See General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 10.1, Gospel Library.)"
+                }
+              ]
+            },
+            {
+              "heading": "Deacons Quorum",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Young men join the deacons quorum beginning in January of the year they turn 12. At this time they are also eligible to be ordained deacons if they are prepared and worthy. Duties include passing the sacrament and assisting the bishop in “administering all temporal things” (Doctrine and Covenants 107:68). (See 10.1.3.1.)"
+                }
+              ]
+            },
+            {
+              "heading": "President",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The deacons quorum president’s responsibilities include leading quorum efforts in participating in God’s work of salvation and exaltation; getting to know and serve each quorum member, including those who do not attend quorum meetings; strengthening new and returning members; teaching quorum members their priesthood duties; and planning and conducting quorum meetings (see 10.4.2). His counselors support him in his responsibilities. The quorum presidency should meet regularly (see 10.4.3)."
+                }
+              ]
+            },
+            {
+              "heading": "Youth Council",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The deacons quorum president is a member of the ward youth council. The purpose of this council is to help the youth bring others to Jesus Christ and to help accomplish the work of salvation and exaltation. The bishop presides over the ward youth council. (See 10.4.4.)"
+                }
+              ]
+            },
+            {
+              "heading": "Service and Activities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The bishopric and youth quorum leaders, supported by advisers, plan service and activities. These should help accomplish the work of salvation and exaltation. They should be balanced among four areas of personal growth: spiritual, social, physical, and intellectual. (See 10.2.1.3.)"
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Additional guidelines and policies, including supporting young men with disabilities, receiving Children and Youth emblems, and gathering fast offerings, are found in section 10.8 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Deacons Quorum Counselor",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/10-aaronic-priesthood?lang=eng#title_number23https://www.churchofjesuschrist.org/study/manual/general-handbook/10-aaronic-priesthood?lang=eng#title_number23"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of the Aaronic Priesthood",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Aaronic Priesthood quorums help young men make and keep sacred covenants and deepen their conversion to Jesus Christ and His gospel. The purpose of a quorum is to help priesthood holders work together to participate in God’s work of salvation and exaltation. (See General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 10.1, Gospel Library.)"
+                }
+              ]
+            },
+            {
+              "heading": "Deacons Quorum",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Young men join the deacons quorum beginning in January of the year they turn 12. At this time they are also eligible to be ordained deacons if they are prepared and worthy. Duties include passing the sacrament and assisting the bishop in “administering all temporal things” (Doctrine and Covenants 107:68). (See 10.1.3.1.)"
+                }
+              ]
+            },
+            {
+              "heading": "Counselor",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The deacons quorum counselors support the president with his responsibilities, including leading quorum efforts in participating in God’s work of salvation and exaltation; getting to know and serve each quorum member, including those who do not attend quorum meetings; strengthening new and returning members; teaching quorum members their priesthood duties; and planning and conducting quorum meetings (see 10.4.2). The quorum presidency should meet regularly (see 10.4.3)."
+                }
+              ]
+            },
+            {
+              "heading": "Service and Activities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The bishopric and youth quorum leaders, supported by advisers, plan service and activities. These should help accomplish the work of salvation and exaltation. They should be balanced among four areas of personal growth: spiritual, social, physical, and intellectual. (See 10.2.1.3.)"
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Additional guidelines and policies, including supporting young men with disabilities, receiving Children and Youth emblems, and gathering fast offerings, are found in section 10.8 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Deacons Quorum Secretary",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/10-aaronic-priesthood?lang=eng#title_number23https://www.churchofjesuschrist.org/study/manual/general-handbook/10-aaronic-priesthood?lang=eng#title_number23"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of the Aaronic Priesthood",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Aaronic Priesthood quorums help young men make and keep sacred covenants and deepen their conversion to Jesus Christ and His gospel. The purpose of a quorum is to help priesthood holders work together to participate in God’s work of salvation and exaltation. (See General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 10.1, Gospel Library.)"
+                }
+              ]
+            },
+            {
+              "heading": "Deacons Quorum",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Young men join the deacons quorum beginning in January of the year they turn 12. At this time they are also eligible to be ordained deacons if they are prepared and worthy. Duties include passing the sacrament and assisting the bishop in “administering all temporal things” (Doctrine and Covenants 107:68). (See 10.1.3.1.)"
+                }
+              ]
+            },
+            {
+              "heading": "Secretary",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "When quorum secretaries are called, they prepare agendas for meetings and take notes. They also help the ward clerk or a quorum adviser keep track of attendance. (See 10.4.2.)"
+                }
+              ]
+            },
+            {
+              "heading": "Service and Activities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The bishopric and youth quorum leaders, supported by advisers, plan service and activities. These should help accomplish the work of salvation and exaltation. They should be balanced among four areas of personal growth: spiritual, social, physical, and intellectual. (See 10.2.1.3.)"
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Additional guidelines and policies, including supporting young men with disabilities, receiving Children and Youth emblems, and gathering fast offerings, are found in section 10.8 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Aaronic Priesthood Quorum Adviser/Specialist",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/10-aaronic-priesthood?lang=eng#title_number28"
+          },
+          "sections": [
+            {
+              "heading": "What Should I Focus On?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "“Leaders encourage members to engage in God’s work by becoming ‘true followers of … Jesus Christ’ (Moroni 7:48)” (General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 4.1). Your focus is to help each young man in your quorum increase his faith in Jesus Christ and progress along the covenant path toward receiving the Melchizedek Priesthood and making temple covenants."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "In President Russell M. Nelson’s first address as President of the Church, he counseled: “Your commitment to follow the Savior by making covenants with Him and then keeping those covenants will open the door to every spiritual blessing and privilege available to men, women, and children everywhere. … The end for which each of us strives is to be endowed with power in a house of the Lord, sealed as families, faithful to covenants made in a temple that qualify us for the greatest gift of God—that of eternal life” (“As We Go Forward Together,” Ensign, Apr. 2018, 7)."
+                }
+              ]
+            },
+            {
+              "heading": "Lead in the Savior’s Way",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "You are a disciple of Jesus Christ. Discipleship includes loving, teaching, leading, and serving others. President Henry B. Eyring taught: “You are called to represent the Savior. Your voice to testify becomes the same as His voice, your hands to lift the same as His hands” (“Rise to Your Call,” Ensign or Liahona, Nov. 2002, 76)."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The following leadership principles will help you as you seek to bless the young men you serve:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Prepare spiritually.",
+                    "Minister to all of God’s children.",
+                    "Teach the gospel of Jesus Christ.",
+                    "Preside in righteousness.",
+                    "Counsel together and build unity.",
+                    "Delegate responsibility and ensure accountability.",
+                    "Prepare others to be leaders and teachers.",
+                    "Plan meetings, lessons, and activities with clear purposes."
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "For more information, see General Handbook, 4.2."
+                }
+              ]
+            },
+            {
+              "heading": "Teach in the Savior’s Way",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Every lesson and activity is an opportunity for young men to learn the truths of the gospel and how to apply those truths to their daily lives. Help create a setting where the Spirit can teach. Help the young men recognize the promptings of the Holy Ghost, and invite them to act on what they hear and feel."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Help the quorum presidency improve learning and teaching in Aaronic Priesthood quorums. Help them review upcoming lessons and activities in presidency meetings and discuss how to improve gospel learning and teaching in Aaronic Priesthood classes."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Prayerfully prepare for and teach the lessons the quorum presidency invites you to teach (see “Assist with Sunday Quorum Meetings” below)."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Under the direction of the Aaronic Priesthood quorum presidency, instruct and mentor young men who are invited to teach a lesson or a portion of a lesson. Help them gain confidence in their ability to teach by the Spirit."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Participate in teacher council meetings. In these meetings, teachers discuss the principles in Teaching in the Savior’s Way. All quorum advisers should attend these meetings."
+                }
+              ]
+            },
+            {
+              "heading": "Know and Love Each Young Man in Your Quorum",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "As you come to know and love the young men you are called to serve, you can help them progress toward lifelong conversion to the gospel of Jesus Christ. Prayerfully counsel together with the bishopric and the quorum presidency to decide who needs your time and attention. As you reach out to those you are assigned by the presidency to serve, you will find that your love for each young man increases. As you pray for the gift of charity, your heart will be filled with love for the Savior and for others (see Moroni 7:46–48)."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Elder Dale G. Renlund taught: “In the Church, to effectively serve others we must see them through a parent’s eyes, through Heavenly Father’s eyes. Only then can we begin to comprehend the true worth of a soul. Only then can we sense the love that Heavenly Father has for all of His children. Only then can we sense the Savior’s caring concern for them. … Only when we see through Heavenly Father’s eyes can we be filled with ‘the pure love of Christ’ [Moroni 7:47]” (“Through God’s Eyes,” Ensign or Liahona, Nov. 2015, 94)."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "You can come to know and love the young men you serve by:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Praying for each young man.",
+                    "Getting to know each young man’s interests, strengths, and challenges.",
+                    "Giving special attention to the needs of new members or less-active members.",
+                    "Showing love to each young man in ways that are suited to his needs.",
+                    "Under the direction of the bishopric or quorum presidency, counseling with each young man’s parents to learn how you can help strengthen their son and encourage him to actively participate in the quorum (see General Handbook, 10.2.1.1).",
+                    "Being willing to share your personal experiences and testimony of the gospel to help guide the young men along the covenant path."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Guide and Support the Aaronic Priesthood Quorum Presidency",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "One of your most important responsibilities as an Aaronic Priesthood quorum adviser is to guide and support the young men serving in the quorum presidency. You have the opportunity to shepherd these young men as they learn to seek and act upon revelation as leaders, to counsel together as a presidency, and to minister to those they have been called to serve. You will mentor them as they learn to act under the direction of the bishopric and participate as members of the ward youth council."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The call to serve in a quorum presidency is the first calling that many young men receive. Some quorum leaders, especially those who are new to the calling, may need a lot of help from you. As they gain experience, they will gain confidence and skill as leaders and will be able to take on more responsibility."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Your bishopric has the responsibility to call young men as quorum leaders and may counsel with you regarding young men to serve in quorum presidencies."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "To help the young men lead their quorums:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Under the direction of the bishopric, provide regular leadership training to the quorum presidency (see “Quorum and Class Presidency Resources”). Make sure that new quorum presidency members receive an initial orientation from a member of the bishopric.",
+                    "Give quorum leaders experiences and opportunities that will help them develop spiritually, intellectually, physically, and socially (see Luke 2:52).",
+                    "Teach quorum leaders how to minister in brotherly love and service.",
+                    "Help young men lead quorum meetings with dignity and in a manner that invites the Spirit. Quorum meetings should reflect the principles in Doctrine and Covenants 43:8–10.",
+                    "Set a righteous example for the young men to help them come unto Christ."
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Encourage quorum leaders to identify the needs of the quorum by prayerfully pondering questions such as the following:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "What would help quorum members better understand and live the gospel?",
+                    "How can we help them feel the love of the Lord and discover the blessings of following Him?",
+                    "What interests and goals do the young men have? What skills do they need to learn for the future?",
+                    "How can we bless each quorum member in a way that builds and supports his family as well?",
+                    "What can we do to build unity within the quorum?",
+                    "How can we reach out to those who do not attend regularly?"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "As the quorum presidency prays for and gets to know the young men they serve, they will be better prepared to plan Sunday meetings and Aaronic Priesthood service and activities. Understanding class members’ needs will guide their ministering efforts as a presidency, and they will discover the joy of representing the Savior and caring for others as He would."
+                }
+              ]
+            },
+            {
+              "heading": "Attend Quorum Presidency Meetings",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A member of the bishopric presides over each quorum presidency meeting, and the quorum president conducts the meeting. As an Aaronic Priesthood adviser, you mentor the quorum presidency as they develop as leaders. Consider the three principles—be with them, connect them with heaven, and let them lead—and how you can implement these principles more fully as you work with the quorum presidency. Help the presidency understand their callings, teach them how to lead, and express your trust in their ability to lead. Then let them lead. Communicate clear and loving expectations, but resist the temptation to take over."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Some suggested agenda items for presidency meetings are listed below (see Sample Presidency Meeting Agenda):"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Receive leadership training from a member of the bishopric or an Aaronic Priesthood quorum adviser (see “Quorum and Class Presidency Resources”). This can include reading and discussing scripture passages and instructions from Church leaders that relate to their responsibilities as quorum leaders.",
+                    "Discuss ways quorum leaders can get to know the quorum members and minister to them with genuine friendship and simple service.",
+                    "Counsel together about upcoming Sunday lessons (see “Assist with Sunday Quorum Meetings” below).",
+                    "Plan service and activities that will bless and strengthen the young men and bring unity to the quorum (see “Assist with Quorum Events and Activities” below).",
+                    "Discuss how quorum leaders can help the young men they serve feel and recognize the Spirit, feel Heavenly Father’s love, learn gospel principles, and learn their priesthood duties.",
+                    "Identify ways quorum leaders can demonstrate the joy of living the gospel and following the Savior’s example of “[increasing] in wisdom and stature, and in favour with God and man” (Luke 2:52) in all areas of their lives.",
+                    "Discuss Aaronic Priesthood duties and assignments from the bishopric or others, such as passing the sacrament or gathering fast offerings. Plan how to follow up on those assignments.",
+                    "Consider items to discuss in ward youth council meetings (see General Handbook, 29.2.6). Also review counsel and assignments from previous ward youth council meetings. Plan ways to follow the counsel and fulfill the assignments.",
+                    "Share and act on impressions they receive from the Holy Ghost (see Doctrine and Covenants 8:2; 121:26)."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Assist with Sunday Quorum Meetings",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Sunday Aaronic Priesthood quorum meetings are sacred opportunities for young men to increase in knowledge and testimony of our Savior. In these meetings, young men learn doctrine from the scriptures and general conference messages, discuss how the doctrine applies to their lives, and counsel together about how they can act on what they are learning."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Sunday meetings follow the outlines in Come, Follow Me—For Aaronic Priesthood Quorums and Young Women Classes (ChurchofJesusChrist.org). A member of the quorum presidency conducts each meeting and leads the “Counsel Together” discussion. A bishopric member, Aaronic Priesthood adviser, or quorum member teaches the lesson. For more information about Sunday meetings, see “Using Come, Follow Me—For Aaronic Priesthood Quorums and Young Women Classes” on the Come, Follow Me website."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Seek to create a safe environment for young men and their leaders. When adults are teaching young men in Church settings, at least two responsible adults should be present. Ensure that all leaders are familiar with and follow Church policies and guidelines on preventing and responding to abuse, as outlined in “Preventing and Responding to Abuse.”"
+                }
+              ]
+            },
+            {
+              "heading": "Assist with Quorum Events and Activities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Church activities bring Church members and others together as “fellowcitizens with the saints” (Ephesians 2:19). Purposes for activities may include the following:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Build faith in Jesus Christ.",
+                    "Provide fun and foster unity.",
+                    "Provide opportunities for personal growth.",
+                    "Strengthen individuals and families.",
+                    "Help members participate in the work of salvation and exaltation.",
+                    "Aaronic Priesthood quorum activities should strengthen the young men’s testimonies of Jesus Christ, help them magnify their priesthood duties, and prepare them to fulfill their divine roles. Quorum presidencies have the primary responsibility to plan and implement activities and events. You and other Aaronic Priesthood leaders prepare, guide, and support youth so they may succeed. Activities allow advisers to interact with youth, connect them with heaven, and let them lead. Encourage quorum presidencies to involve other young men in planning so all can contribute and gain experience.",
+                    "Youth and adult leaders plan service and activities following the guidelines in General Handbook, 10.2.1.3 and chapter 20. See also ChildrenandYouth.ChurchofJesusChrist.org, AP.ChurchofJesusChrist.org, the annual First Presidency safety letter, and the Safety and Health page on ChurchofJesusChrist.org."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Aaronic Priesthood Quorum Activities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Aaronic Priesthood quorum activities are held on a regularly scheduled day or evening other than Sunday or Monday. Help quorum leaders plan activities that:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Help strengthen the young men’s faith in Jesus Christ and help them progress along the covenant path.",
+                    "Provide a variety of opportunities for the young men to serve others and develop spiritually, socially, physically, and intellectually (see Luke 2:52).",
+                    "Encourage the young men to develop sincere friendships with each other outside of Sunday meetings.",
+                    "Help the young men live their covenants and apply gospel principles in their lives.",
+                    "Teach skills that will help quorum members bless their families now and help them prepare for future service as missionaries, husbands and fathers, Church leaders, and community members."
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "For more information about activities, see General Handbook, 10.2.1.3."
+                }
+              ]
+            },
+            {
+              "heading": "Aaronic Priesthood Quorum Events",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Standards events: These events emphasize moral values and eternal goals. They help youth understand and commit to living gospel standards. For more information, see General Handbook, 10.2.1.3."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Multiday and overnight activities: Young men may plan and participate in overnight activities that strengthen quorum members. They may also plan and participate in at least one multiday activity per year. These activities may be planned at the ward or stake level. Advisers should take advantage of these opportunities to be an example to and build relationships with quorum members. For more information, see the Aaronic Priesthood Quorum Camp Guide."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "For the Strength of Youth (FSY) conference: This is a multistake youth activity held every other year for young men and young women ages 14–18. It is held under the direction of the Area Presidency, and Area Seventies oversee the planning and implementation of the events. For more information, see the FSY website (ChurchofJesusChrist.org)."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Youth conference: Young men and young women ages 14–18 may participate together in a ward or stake youth conference in years when an FSY conference is not being held in their area. For more information, see General Handbook, 20.4, and the youth conference website (ChurchofJesusChrist.org)."
+                }
+              ]
+            },
+            {
+              "heading": "Support Quorum Members Serving as Ministering Brothers",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The elders quorum presidency will assign young men in the teachers and priests quorums to serve as companions to Melchizedek Priesthood holders in ministering to the needs of families in the ward. Encourage and support young men in these assignments. Help quorum members find opportunities through lessons and activities to prepare for this important work."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "For more information about Aaronic Priesthood holders and ministering, see General Handbook, 21.2.2."
+                }
+              ]
+            },
+                        {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "All adults who work with children and youth must complete the Protecting Children and Youth training within one month of being sustained (ProtectingChildren.ChurchofJesusChrist.org). Guidelines and policies regarding children with special needs, safety requirements, the Children and Youth program, and others are found in section 12.5 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ward Missionary Callings",
+      "callings": [
+        {
+          "title": "Ward Mission Leader",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/23?lang=eng#title_number17"
+          },
+          "sections": [
+            {
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The bishopric consults with the stake president to determine whether to call a ward mission leader. If they decide to extend this calling, the bishopric counsels with the elders quorum and Relief Society presidents in determining whom to call."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The ward mission leader should be a Melchizedek Priesthood holder. If a ward mission leader is not called, a member of the elders quorum presidency fills this role."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The ward mission leader supports the elders quorum presidency and Relief Society presidency in their missionary responsibilities. He also has the following responsibilities:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Coordinate the work of ward members and leaders, ward missionaries, and full-time missionaries. This may include coordinating teaching efforts, baptismal services, and efforts to strengthen new members. It can also include planning ways to help ward members share the gospel.",
+                    "Lead weekly missionary coordination meetings (see 23.4).",
+                    "Attend ward council meetings when invited.",
+                    "Help the ward council develop and implement the ward plan for sharing the gospel and strengthening new and returning members (see 23.6.6).",
+                    "Seek opportunities to help full-time missionaries fulfill their purpose by sharing the gospel and building relationships with members. Where approved, this may include eating meals with members (preferably with part-member families and new and returning members when possible; see 24.6.2.3).",
+                    "Work with the ward temple and family history leader and consultants to help those who are learning the gospel, new members, and returning members engage in temple and family history efforts."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ward Missionary",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/23?lang=eng#title_number18"
+          },
+          "sections": [
+            {
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Ward missionaries help ward members experience the joy of sharing the gospel as described in 23.1. They serve under the direction of the ward mission leader or the member of the elders quorum presidency who fills this role. The elders quorum and Relief Society presidents may suggest members who could serve."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ward missionaries teach by word and example how to love others, share their faith, and invite others to receive the blessings of the gospel. They also help ward members minister to new and returning members."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ward missionaries participate in weekly coordination meetings (see 23.4)."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Temple and Family History Callings",
+      "callings": [
+        {
+          "title": "Ward Temple and Family History Leader",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/25-temple-and-family-history-work?lang=eng#title_number9"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Temple and Family History Work",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Temple ordinances and covenants bless Heavenly Father’s children. Heavenly Father invites all His children to qualify for and receive temple ordinances. Church members are encouraged to discover and identify their ancestors and perform temple ordinances on their behalf (see Doctrine and Covenants 128:18). Temple and family history work is the means for uniting and sealing families for eternity in the temple (see Matthew 16:19). (See General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 25.)p"
+                }
+              ]
+            },
+            {
+              "heading": "Ward Temple and Family History Leader",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The ward temple and family history leader’s main responsibility is to support the elders quorum and Relief Society presidencies in their temple and family history responsibilities. He instructs ward temple and family history consultants and coordinates their efforts to help members experience the joy of discovering their ancestors and performing temple ordinances on their behalf. He also coordinates temple and family history efforts with ward organization leaders, including youth quorum and class presidencies (see 25.2.3)."
+                }
+              ]
+            },
+            {
+              "heading": "Additional Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Ward temple and family history leaders work with the ward mission leader and the missionaries to help those learning the gospel, new members, and returning members engage in temple and family history work. Where applicable, he assigns ward temple and family history consultants to serve in the family history center (see 25.3.6)."
+                }
+              ]
+            },
+            {
+              "heading": "Meetings and Councils",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The ward temple and family history leader helps the ward council develop and implement the ward temple and family history plan (see 25.2.6). They also lead ward temple and family history coordination meetings (see 25.2.7) and attend ward council meetings when invited."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ward Temple and Family History Consultant",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/25-temple-and-family-history-work?lang=eng#title_number9https://www.churchofjesuschrist.org/study/manual/general-handbook/25-temple-and-family-history-work?lang=eng#title_number10"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Temple and Family History Work",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Temple ordinances and covenants bless Heavenly Father’s children. Heavenly Father invites all His children to qualify for and receive temple ordinances. Church members are encouraged to discover and identify their ancestors and perform temple ordinances on their behalf (see Doctrine and Covenants 128:18). Temple and family history work is the means for uniting and sealing families for eternity in the temple (see Matthew 16:19). (See General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 25.)"
+                }
+              ]
+            },
+            {
+              "heading": "Temple and Family History Consultant",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Ward temple and family history consultants serve under the direction of the ward temple and family history leader or a member of the elders quorum presidency if one is not called, and coordinate temple and family history work for the ward (see 25.2.3). They participate in temple and family history coordination meetings (see 25.2.7) and serve in a local FamilySearch center when assigned (see 25.3.6)."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A consultant’s primary responsibility is to help others in simple ways to experience the joy of discovering their ancestors and performing temple ordinances on their behalf. These experiences are especially important for those learning the gospel, new and returning members, and those preparing to receive a recommend for proxy baptisms and confirmations (see 25.2.4)."
+                }
+              ]
+            },
+            {
+              "heading": "Supporting Members",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Each ward should have a simple temple and family history plan to help guide your work. This plan helps ward members, including children and youth, prepare to worship in the house of the Lord and participate in family history work as often as their circumstances allow (see 25.2.6)."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Consultants support members by helping them prepare to receive their own temple ordinances and covenants and then to serve their ancestors by performing temple ordinances on their behalf. Following are resources to help temple and family history consultants fulfill their responsibilities (see 25.4)."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Music Callings",
+      "callings": [
+        {
+          "title": "Ward Music Coordinator",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/19-music?lang=eng#title_number14"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of Music in the Church",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Sacred music increases faith in Jesus Christ. It invites the Spirit and teaches doctrine. It also creates a feeling of reverence, unifies members, and provides a way to worship Heavenly Father and Jesus Christ. The Lord declared, “My soul delighteth in the song of the heart” (Doctrine and Covenants 25:12). (See General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 19.1.)"
+                }
+              ]
+            },
+            {
+              "heading": "Ward Music Coordinator",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Ward music coordinators help ward members increase faith in and worship of Heavenly Father and Jesus Christ through sacred music. They serve under the direction of the bishop. Ward music coordinators are a resource for the bishop and other ward leaders on music matters. Music coordinators may attend ward council meetings as requested by the bishop. (See 19.4.2.)"
+                }
+              ]
+            },
+            {
+              "heading": "Music for Church Meetings",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "“Inspirational music is an essential part of our church meetings” (Hymns, First Presidency Preface). Musical selections should teach the gospel with power and clarity (see 19.3.1)."
+                }
+              ]
+            },
+            {
+              "heading": "Music for Sacrament Meeting",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Music in sacrament meeting includes singing of hymns to open and close the meeting and before the administration of the sacrament. Sacrament meeting could also include one or more additional hymns or musical presentations. Hymns or other sacred musical selections may be used for prelude and postlude music, choir music, and solo or small group presentations. (See 19.3.2.)"
+                }
+              ]
+            },
+            {
+              "heading": "Training and Resources",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Ward music coordinators recommend and orient members for service in ward music callings. They offer support and instruction and supervise music training as needed. (See 19.6.) If no accompanist is available for ward meetings, see section 19.4.3.2 of the General Handbook to access recorded accompaniment."
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "For additional policies and guidelines, such as obtaining music, use of meetinghouse instruments for practice, or community choirs, see section 19.7 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ward Music Leader",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/19-music?lang=eng#title_number15"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of Music in the Church",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Sacred music increases faith in Jesus Christ. It invites the Spirit and teaches doctrine. It also creates a feeling of reverence, unifies members, and provides a way to worship Heavenly Father and Jesus Christ. The Lord declared, “My soul delighteth in the song of the heart” (Doctrine and Covenants 25:12). (See General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 19.1.)"
+                }
+              ]
+            },
+            {
+              "heading": "Ward Music Leader",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The ward music leader helps ward members increase faith in and worship of Heavenly Father and Jesus Christ through sacred music. They conduct the congregational hymns for sacrament meeting and for other ward meetings as requested (see 19.4.3.1)."
+                }
+              ]
+            },
+            {
+              "heading": "Music for Church Meetings",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "“Inspirational music is an essential part of our church meetings” (Hymns, First Presidency Preface). Musical selections should teach the gospel with power and clarity (see 19.3.1)."
+                }
+              ]
+            },
+            {
+              "heading": "Music for Sacrament Meeting",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Music in sacrament meeting includes singing of hymns to open and close the meeting and before the administration of the sacrament. Sacrament meeting could also include one or more additional hymns or musical presentations. Hymns or other sacred musical selections may be used for prelude and postlude music, choir music, and solo or small group presentations. (See 19.3.2.)"
+                }
+              ]
+            },
+            {
+              "heading": "Training and Resources",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "For details about music training, see section 19.6 of the General Handbook. If no accompanist is available for ward meetings, see section 19.4.3.2 to access recorded accompaniment."
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "For additional policies and guidelines, such as obtaining music, use of meetinghouse instruments for practice, or community choirs, see section 19.7 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ward Accompanist",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/19-music?lang=eng#title_number16https://www.churchofjesuschrist.org/study/manual/general-handbook/19-music?lang=eng#title_number15"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of Music in the Church",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Sacred music increases faith in Jesus Christ. It invites the Spirit and teaches doctrine. It also creates a feeling of reverence, unifies members, and provides a way to worship Heavenly Father and Jesus Christ. The Lord declared, “My soul delighteth in the song of the heart” (Doctrine and Covenants 25:12). (See General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 19.1.)"
+                }
+              ]
+            },
+            {
+              "heading": "Ward Accompanist",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The ward accompanist helps ward members increase faith in Jesus Christ through sacred music. They provide prelude and postlude music and accompaniment for hymns during sacrament meeting and other ward meetings as requested. When needed, the accompanist could also accompany the choir or serve as the Primary pianist. (See 19.4.3.2)."
+                }
+              ]
+            },
+            {
+              "heading": "Music for Church Meetings",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "“Inspirational music is an essential part of our church meetings” (Hymns, First Presidency Preface). Musical selections should teach the gospel with power and clarity (see 19.3.1)."
+                }
+              ]
+            },
+            {
+              "heading": "Music for Sacrament Meeting",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Music in sacrament meeting includes singing of hymns to open and close the meeting and before the administration of the sacrament. Sacrament meeting could also include one or more additional hymns or musical presentations. Hymns or other sacred musical selections may be used for prelude and postlude music, choir music, and solo or small group presentations. (See 19.3.2.)"
+                }
+              ]
+            },
+            {
+              "heading": "Training and Resources",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "For details about music training, see section 19.6 of the General Handbook. If no accompanist is available for ward meetings, see section 19.4.3.2 to access recorded accompaniment."
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "For additional policies and guidelines, such as obtaining music, use of meetinghouse instruments for practice, or community choirs, see section 19.7 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ward Choir Director",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/19-music?lang=eng#title_number15"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of Music in the Church",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Sacred music increases faith in Jesus Christ. It invites the Spirit and teaches doctrine. It also creates a feeling of reverence, unifies members, and provides a way to worship Heavenly Father and Jesus Christ. The Lord declared, “My soul delighteth in the song of the heart” (Doctrine and Covenants 25:12). (See General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 19.1.)"
+                }
+              ]
+            },
+            {
+              "heading": "Ward Choir Director",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The ward choir director helps ward members increase faith in and worship of Heavenly Father and Jesus Christ through sacred music. They recommend music for the ward choir, direct choir rehearsals, and conduct the choir in Church meetings (see 19.4.3.3)."
+                }
+              ]
+            },
+            {
+              "heading": "Ward Choirs",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Church choirs bring glory to God, unify and edify Church members, and bring joy to participants and congregations. Choirs are encouraged to use the hymns of the Church, which invite the Spirit and help choir participants and congregations learn the gospel (see Hymns, 381–83). Church choirs may also sing other sacred musical selections. All musical selections should teach the gospel with power and clarity. (See 19.3.)"
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Choir rehearsals do not usually exceed one hour. For additional policies and guidelines, such as obtaining music, use of meetinghouse instruments for practice, or community choirs, see section 19.7 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ward Choir Accompanist",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/19-music?lang=eng#title_number15"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of Music in the Church",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Sacred music increases faith in Jesus Christ. It invites the Spirit and teaches doctrine. It also creates a feeling of reverence, unifies members, and provides a way to worship Heavenly Father and Jesus Christ. The Lord declared, “My soul delighteth in the song of the heart” (Doctrine and Covenants 25:12). (See General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 19.1.)"
+                }
+              ]
+            },
+            {
+              "heading": "Ward Choir Accompanist",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The ward choir accompanist helps ward members increase faith in and worship of Heavenly Father and Jesus Christ through sacred music. They play for choir rehearsals and when the choir sings in Church meetings (see 19.4.3.3)."
+                }
+              ]
+            },
+            {
+              "heading": "Ward Choirs",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Church choirs bring glory to God, unify and edify Church members, and bring joy to participants and congregations. Choirs are encouraged to use the hymns of the Church, which invite the Spirit and help choir participants and congregations learn the gospel (see Hymns, 381–83). Church choirs may also sing other sacred musical selections. All musical selections should teach the gospel with power and clarity. (See 19.3.)"
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Choir rehearsals do not usually exceed one hour. For additional policies and guidelines, such as obtaining music, use of meetinghouse instruments for practice, or community choirs, see section 19.7 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ward Music Specialist",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/19-music?lang=eng#title_number15https://www.churchofjesuschrist.org/study/manual/general-handbook/19-music?lang=eng#title_number15"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Purpose of Music in the Church",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Sacred music increases faith in Jesus Christ. It invites the Spirit and teaches doctrine. It also creates a feeling of reverence, unifies members, and provides a way to worship Heavenly Father and Jesus Christ. The Lord declared, “My soul delighteth in the song of the heart” (Doctrine and Covenants 25:12). (See General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 19.1.)"
+                }
+              ]
+            },
+            {
+              "heading": "Ward Music Specialist",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Ward music specialists help ward members increase faith in and worship of Heavenly Father and Jesus Christ through sacred music. They may be called to help provide music training in the ward (see 19.4.3.5). For details about music training, see section 19.6 of the General Handbook."
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "For additional policies and guidelines, such as obtaining music, use of meetinghouse instruments for practice, or community choirs, see section 19.7 of the General Handbook."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Other Callings",
+      "callings": [
+        {
+          "title": "Disability Specialist",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/38-church-policies-and-guidelines?lang=eng#title_number167"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord is grateful for your willingness to serve in His Church. Below is an overview of the responsibilities for your calling."
+                }
+              ]
+            },
+            {
+              "heading": "Members with Disabilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "“Church members are encouraged to follow the Savior’s example of offering hope, understanding, and love to those who have disabilities” (General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 38.8.27). Your focus as a ward disability specialist is to help individuals prepare to make and keep sacred covenants."
+                }
+              ]
+            },
+            {
+              "heading": "Disability Specialist",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The disability specialist serves members and leaders by getting to know individuals with disabilities and their families; responding to disability-related questions and concerns from caregivers, leaders, and others; and helping individuals access Church materials, meetings, and activities. The specialist can also help identify meaningful opportunities for members with disabilities to serve. (See 38.8.27.9.)"
+                }
+              ]
+            },
+            {
+              "heading": "Additional Responsibilities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Identify and learn about members in your ward who have disabilities. Prayerfully seek inspiration about how these members and their families or caregivers can be included and supported. Offer to attend ward council meetings to help leaders understand how they can support members with disabilities. For additional resources, see disability.ChurchofJesusChrist.org."
+                }
+              ]
+            },
+            {
+              "heading": "Guidelines and Policies",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "For guidelines on supporting members in hospitals or care centers, see section 38.8.43 in the General Handbook. For guidelines on ordinances for individuals with intellectual or physical disabilities, see sections 38.2.4 and 38.2.5."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Technology Specialist",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": ""
+          },
+          "sections": [
+            {
+              "heading": "What Should I Focus On?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "“Leaders encourage members to engage in God’s work by becoming ‘true followers of … Jesus Christ’ (Moroni 7:48)” (General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints, 4.1, Gospel Library). Your focus is to help the Lord hasten His work through the use of technology in the ward or stake."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "In President Russell M. Nelson’s first address as President of the Church, he counseled: “Your commitment to follow the Savior by making covenants with Him and then keeping those covenants will open the door to every spiritual blessing and privilege available to men, women, and children everywhere. …"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "“The end for which each of us strives is to be endowed with power in a house of the Lord, sealed as families, faithful to covenants made in a temple that qualify us for the greatest gift of God—that of eternal life” (“As We Go Forward Together,” Ensign, Apr. 2018, 7)."
+                }
+              ]
+            },
+            {
+              "heading": "Understand Stake or Ward Technology Needs and Expectations",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "As a technology specialist, you will work with many different people and technologies to help spread the gospel. Elder David A. Bednar said: “We are blessed to live, learn, and serve in this most remarkable dispensation. An important aspect of the fulness that is available to us in this special season is a miraculous progression of innovations and inventions that have enabled and accelerated the work of salvation: from trains to telegraphs to radios to automobiles to airplanes to telephones to transistors to televisions to computers to satellite transmissions to the internet—and to an almost endless list of technologies and tools that bless our lives. All of these advancements are part of the Lord hastening His work in the latter days” (“Flood the Earth through Social Media,” Liahona, Aug. 2015, 48–53)."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "You will want to:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Meet with those who called you to learn about their expectations for your role and their vision for technology use in meetinghouses. Their instruction may include what meetings you attend, how you receive assignments, how you report progress or issues, and how you align your work with the Church’s policies and tools.",
+                    "If you are a technology specialist for your ward, meet with the technology specialist for your stake and the physical facilities representative (PFR) for your stake to determine their expectations for your role, how frequently you should send updates, and best communication practices.",
+                    "Tour your meetinghouse(s) to understand what technology is available and in good repair.",
+                    "When possible, meet with those who have supported these technologies previously. Seek advice about how to best set up and support meetings and broadcasts."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Use Technology to Help Hasten the Lord’s Work",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Technology specialists are called to help hasten the work of the Lord in local units. Your work will focus on the following basic responsibilities:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Set up, test, operate, take down, and store equipment for ward or stake conferences, broadcasts, virtual meetings, and other meetings.",
+                    "The technology specialist for the stake manages Wi-Fi and network connectivity, computers, internet routers, and Church firewalls for all wards in the stake. This includes computers and equipment for stake family history centers (FHCs).",
+                    "The technology specialist for the ward manages virtual meetings and media setup for ward meetings and other streaming events. They manage microphone setup and usage.",
+                    "All technology specialists stay up to date on Church technology policies, products, and services.",
+                    "Help priesthood leaders and members become self-reliant in using technology for classrooms and meetings. Provide support to priesthood leaders, teachers, and stake FHCs.",
+                    "If needed, request that additional technology specialists be called to support you in meeting the needs in the ward or stake.",
+                    "As requested, provide quarterly training to priesthood leaders and clerks on technology policies, products, and services.",
+                    "Troubleshoot equipment problems. For help, contact the Global Service Department (GSD). For FHC equipment problems, contact the FHC Support group."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Ensure Equipment Is Available and Secure",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Know what technology is available for use in your ward or stake."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Understand how equipment is requested, planned for, purchased, installed, supported, scheduled, shared, and replaced."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "If you are a stake technology specialist, coordinate with the facilities manager (FM) through the PFR for repairs and replacements needed throughout the stake. (See “Facilities Management Group (FMG) and Facilities Manager” in the “Who Do I Work With?” section of this resource.)"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Coordinate with the FMG through the PFR to set up internet service through an internet service provider (ISP) and choose locations for wired and wireless access."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Verify that equipment is secure."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Verify that confidential information on computers is secure and that data is backed up regularly."
+                }
+              ]
+            },
+            {
+              "heading": "Know How to Set Up and Operate Meetinghouse Technology",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "As a technology specialist, you should know how to set up and operate all technology approved for use in your meetinghouse(s). This section outlines the equipment you will work with and gives examples of when you will be called on to provide support."
+                }
+              ]
+            },
+            {
+              "heading": "Equipment All Technology Specialists Will Work With",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "As a technology specialist, you will want to familiarize yourself with the following equipment in order to best serve your ward or stake."
+                }
+              ]
+            },
+            {
+              "heading": "Printers, Copiers, and Multifunction Devices",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Work with clerks and ward librarians to determine when printers or copiers need toner, ink, or paper. In most stakes, the agent bishop of each building purchases these items. For repairs, work with your PFR and FM."
+                }
+              ]
+            },
+            {
+              "heading": "Audio/Video (A/V) Equipment",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Audio and video equipment available in your meetinghouse(s) may include televisions, projectors, projection screens, computers, media players, audio systems, microphones, translation systems, assistive listening devices, and set-top boxes. You may be asked to support use of audio and video equipment to meet many different needs."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Keep in mind that there are only a certain number of A/V devices in each meetinghouse. Work with your PFR, FM, and other technology specialists in your stake to determine how to meet technology needs for your ward, including when equipment needs to be purchased, repaired, or replaced."
+                }
+              ]
+            },
+            {
+              "heading": "Virtual Broadcasting",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "As the Church continues to grow, Church leaders’ ability to communicate with other leaders and members in remote locations has become increasingly important. As a technology specialist for a ward, you will be asked to help stream sacrament meetings or other meetings as needed. Zoom software is provided by the Church to make facilitating these meetings easy."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "For conferences or meetings, refer to the Meetinghouse Technology section of the Help Center site at ChurchofJesusChrist.org for information about setting up and testing equipment before an event."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "You are responsible to ensure that policies on the use of cameras are followed."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "History Specialist",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/33-records-and-reports?lang=eng#title_number44"
+          },
+          "sections": [
+            {
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord has commanded that “a history of all the important” matters concerning His Church be written and kept (Doctrine and Covenants 69:3; see also verse 5; Alma 37:2)."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Each unit in the Church is to document important matters concerning the unit. These matters include historical accounts from unit leaders."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Keeping a history is a spiritual work that will strengthen the faith of those who write and read it. Documenting stories throughout the year will improve the quality of the history."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Stake and ward priesthood and organization leaders contribute stories using the Unit History tool on ChurchofJesusChrist.org. Stake and ward clerks have the primary responsibility to organize and coordinate this effort. The stake presidency and bishopric may call a stake or ward history specialist to help. Additional instructions are available in the tool’s Quick Start Guide."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Members may use the Unit History tool to view stories that have been published by their ward and stake leaders. Published stories are automatically preserved by the Church."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ward Welfare and Self-Reliance Specialists",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/22-providing-for-temporal-needs?lang=eng#title_number60"
+          },
+          "sections": [
+            {
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Bishoprics may call individuals or couples as ward welfare and self-reliance specialists. These specialists support ward leaders in their efforts to care for others and help them become more self-reliant."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Specialists may be assigned to specific areas of focus. These could include the following:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Employment.",
+                    "Education.",
+                    "Preparedness.",
+                    "Emotional health.",
+                    "Nutrition.",
+                    "Personal finances."
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Bishoprics may also ask specialists to help coordinate or facilitate self-reliance groups. These groups are generally organized by stake or ward councils."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ward Interpreter",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/38-church-policies-and-guidelines?lang=eng#title_number167"
+          },
+          "sections": [
+            {
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Lord wants everyone to understand the gospel in his or her own language (see Doctrine and Covenants 90:11). A bishop may call ward interpreters."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "For more information, see Church Interpretation Training and Best Practices at https://www.churchofjesuschrist.org/callings/church-interpretation-training-and-best-practices?lang=eng"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ward Young Single Adult Leader",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/14-single-members?lang=eng#title_number22"
+          },
+          "sections": [
+            {
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "In a ward with many young single adults, the bishopric may call a young single adult man and woman as young single adult leaders. Their responsibilities include:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Helping young single adults participate in God’s work of salvation and exaltation (see 14.2).",
+                    "Serving on the stake young single adult committee.",
+                    "Leading the ward young single adult committee if one is formed.",
+                    "Meeting regularly with the elders quorum presidency and Relief Society presidency. In these meetings, they discuss the strengths of young single adults and how to help meet their needs. They also focus on ministering to young single adults.",
+                    "Attending ward council meetings when invited."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ward Building Representative",
+          "handbookReference": {
+            "label": "General Handbook",
+            "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/35?lang=eng#title_number25"
+          },
+          "sections": [
+            {
+              "heading": "Responsibilities of a Ward Building Representative",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Ward building representatives play a crucial role in ensuring that the ward’s meetinghouse is clean, well maintained, and a welcoming place for worship and activities. They work closely with ward members to coordinate cleaning and maintenance efforts."
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Coordinate the cleaning and maintenance of the ward’s meetinghouse.",
+                    "Schedule and oversee cleaning assignments for ward members.",
+                    "Ensure that the meetinghouse is prepared for worship services and activities.",
+                    "Address any maintenance issues promptly and report major concerns to stake leadership.",
+                    "Promote a spirit of reverence and care for the meetinghouse among ward members."
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "More resources and information at https://www.churchofjesuschrist.org/callings/ward-building-representatives?lang=eng#0000019c-c035-dd16-af9d-e3f5d02e0000"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
