@@ -1,12 +1,15 @@
 
-const CACHE_NAME = "calling-directory-v2";
+const CACHE_NAME = "calling-directory-v3";
 
 const APP_FILES = [
     "./",
     "./index.html",
+    "./manifest.json",
     "./styles.css",
     "./app.js",
-    "./data/callings.json"
+    "./data/callings.json",
+    "./icons/icon-192.png",
+    "./icons/icon-512.png"
 ];
 
 self.addEventListener("install", event => {
